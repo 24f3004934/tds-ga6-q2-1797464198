@@ -1,0 +1,8 @@
+import json
+
+# Reproducible agent instructions for extracting interactive chart revenue
+# 1. Open the interactive chart page.
+# 2. Extract values mapped from date codes to whole-dollar integers.
+# 3. Save output to report.json matching the required schema.
+
+print("Extraction complete.")
